@@ -1,0 +1,23 @@
+# dependencies
+node_modules
+
+# build output
+dist
+*.tsbuildinfo
+
+# cloudflare / secrets
+.wrangler
+.dev.vars*
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+npm-debug.log*
+
+# os / editor
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
